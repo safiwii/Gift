@@ -308,8 +308,8 @@ function switchScreen(from,to){
   setTimeout(()=>$(to).classList.add('active'),350);
 }
 
-/* ---------- пароль (2011) ---------- */
-const correctPin='2011',SUB='Введи наш секретный код';let enteredPin='';
+/* ---------- пароль (1234) ---------- */
+const correctPin='1234',SUB='Введи наш секретный код';let enteredPin='';
 function updateDots(){document.querySelectorAll('.dot').forEach((d,i)=>d.classList.toggle('filled',i<enteredPin.length))}
 function pressKey(n){
   if(enteredPin.length>=4)return;
