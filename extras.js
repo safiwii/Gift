@@ -209,7 +209,7 @@ function frame(now){
 /* надпись проявляется золотым блеском с бегущей искоркой */
 function revealText(id){
   const el=$('final-handwriting');el.textContent='';
-  const rows=[['Happy birthday to U.',2200],['My T.',1100]].map((r,n)=>{
+  const rows=[['For U.',2200],['Name.',1100]].map((r,n)=>{
     const row=document.createElement('div');row.className='fin-row';
     row.innerHTML='<div class="fin-line"><span class="fin-txt shine"></span></div><i class="fin-spark"></i>';
     const t=row.querySelector('.fin-txt');t.textContent=r[0];t.style.animationDelay=(3+n*1.1)+'s';
@@ -251,7 +251,7 @@ safe(()=>{
   window.startFinal=function(){
     if(finalTyped)return;finalTyped=true;
     runId++;lit=blown=false;pulse=0;flame.className='c-flame';
-    const w=$('wish');w.textContent='Загадай желание и задуй свечу ✨';w.classList.remove('show');
+    const w=$('wish');w.textContent='Желание';w.classList.remove('show');
     $('final-handwriting').textContent='';
     build();t0=performance.now()+300;spawnPetals(30);
   };
